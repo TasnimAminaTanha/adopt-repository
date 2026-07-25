@@ -1,0 +1,51 @@
+h2{
+    color: chocolate;
+}
+
+span{
+    color: rgb(237, 125, 45);
+}
+
+.card{
+    width: 400px;
+    background-color: rgb(255, 255, 255);
+   border: 2px solid black;
+   border-radius: 25px;
+   margin: 10px;
+   padding: 10px;
+   /* animation: card 2s ease-in 1s 4 alternate ; */
+   box-shadow: 10px 10px 10px gray;
+
+}
+
+#pets{
+    display: flex;
+   justify-content: space-evenly;
+   background-color: rgb(255, 199, 160);
+}
+
+img{
+    width: 100%;
+    border-radius: 25px;
+}
+
+h4{
+    text-align: end;
+    color: chocolate;
+}
+
+@media (max-width:400px) {
+ #pets {
+    flex-wrap: wrap;
+ }
+}
+
+/* @keyframes card{
+    from {
+        background-color: aliceblue;
+    }
+    to {
+        background-color: rgb(184, 27, 184);
+        color: azure;
+    }
+} */
