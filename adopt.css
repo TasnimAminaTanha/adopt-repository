@@ -21,7 +21,7 @@ span{
 #pets{
     display: flex;
    justify-content: space-evenly;
-   background-color: rgb(255, 199, 160);
+   /* background-color: rgb(255, 199, 160); */
 }
 
 img{
